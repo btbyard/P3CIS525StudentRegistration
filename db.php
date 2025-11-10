@@ -1,10 +1,10 @@
 
 <?php
 // Database connection settings for XAMPP local MySQL
-$host = 'localhost';
+$host = 'brad-byard-cis525.ck9o6cu64qjp.us-east-1.rds.amazonaws.com';
 $db   = 'webtech_registration';
 $user = 'P3';
-$pass = 'P3';
+$pass = 'CIS525*2025*';
 
 try {
     // Create PDO connection to MySQL database
